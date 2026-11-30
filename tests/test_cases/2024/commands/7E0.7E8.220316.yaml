@@ -7,5 +7,5 @@ test_cases:
     BRONCO_VCT_INT_DUTY: 31.95496
   response: 7E80562031628E7
 - expected_values:
-    BRONCO_VCT_INT_DUTY: 36.84692
-  response: 7E8056203162F2A
+    BRONCO_VCT_INT_DUTY: 41.86707
+  response: '7E8056203163597'
