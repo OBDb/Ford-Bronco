@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BRONCO_OAR: 0.16113
   response: 7E8056203E80A50
+- expected_values:
+    BRONCO_OAR: 0.55743
+  response: 7E8056203E823AD

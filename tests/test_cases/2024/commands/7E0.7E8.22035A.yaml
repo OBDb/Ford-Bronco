@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     BRONCO_BARO_V: 3.74878
   response: 7E80562035A02FF
+- expected_values:
+    BRONCO_BARO_V: 3.76344
+  response: 7E80562035A0302
+- expected_values:
+    BRONCO_BARO_V: 3.76833
+  response: 7E80562035A0303
