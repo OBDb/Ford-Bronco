@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    BRONCO_TOT: 73.5
-  response: 7E805621E1C0498
+    BRONCO_TOT: 49.625
+  response: 7E805621E1C031A
 - expected_values:
-    BRONCO_TOT: 79.8125
-  response: 7E805621E1C04FD
+    BRONCO_TOT: 63.875
+  response: 7E805621E1C03FE
 - expected_values:
     BRONCO_TOT: 80.1875
   response: 7E805621E1C0503
