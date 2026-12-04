@@ -4,8 +4,8 @@ test_cases:
     BRONCO_TOT: 18.9375
   response: 7E805621E1C012F
 - expected_values:
-    BRONCO_TOT: 63.875
-  response: 7E805621E1C03FE
+    BRONCO_TOT: 31.875
+  response: 7E805621E1C01FE
 - expected_values:
     BRONCO_TOT: 80.1875
   response: 7E805621E1C0503
