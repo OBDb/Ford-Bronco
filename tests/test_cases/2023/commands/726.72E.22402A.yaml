@@ -4,5 +4,5 @@ test_cases:
     BRONCO_VEH_BAT_V: 9.4
   response: 72E0462402A44
 - expected_values:
-    BRONCO_VEH_BAT_V: 14.8
-  response: 72E0462402AB0
+    BRONCO_VEH_BAT_V: 15
+  response: 72E0462402AB4
