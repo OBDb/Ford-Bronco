@@ -4,11 +4,11 @@ test_cases:
     BRONCO_DTE: 229
   response: 7E80562419408F2
 - expected_values:
+    BRONCO_DTE: 281.6
+  response: 7E8056241940B00
+- expected_values:
     BRONCO_DTE: 307.1
   response: 7E8056241940BFF
-- expected_values:
-    BRONCO_DTE: 409.6
-  response: '7E8056241941000'
 - expected_values:
     BRONCO_DTE: 435.3
   response: '7E8056241941101'
