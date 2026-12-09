@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    BRONCO_BAT_V_7E0: 12.502
+  response: 7E80562F44230D6
+- expected_values:
+    BRONCO_BAT_V_7E0: 14.568
+  response: 7E80562F44238E8
+- expected_values:
+    BRONCO_BAT_V_7E0: 14.595
+  response: 7E80562F4423903

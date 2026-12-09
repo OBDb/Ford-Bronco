@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    BRONCO_FUEL_T_7E0: 18.125
+  response: '7E8056204290488'
+- expected_values:
+    BRONCO_FUEL_T_7E0: 24.04688
+  response: '7E8056204290603'
+- expected_values:
+    BRONCO_FUEL_T_7E0: 27.79688
+  response: 7E80562042906F3
+- expected_values:
+    BRONCO_FUEL_T_7E0: 28.42188
+  response: 7E805620429071B

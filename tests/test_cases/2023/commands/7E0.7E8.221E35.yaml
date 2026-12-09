@@ -4,11 +4,29 @@ test_cases:
     BRONCO_DES_TQ_CONV_SLIP: 0
   response: 7E805621E350000
 - expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 1
+  response: 7E805621E350004
+- expected_values:
     BRONCO_DES_TQ_CONV_SLIP: 4
   response: 7E805621E350010
 - expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 4.5
+  response: 7E805621E350012
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 29.75
+  response: 7E805621E350077
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 35
+  response: 7E805621E35008C
+- expected_values:
     BRONCO_DES_TQ_CONV_SLIP: 82
   response: 7E805621E350148
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 124.5
+  response: 7E805621E3501F2
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 161.75
+  response: 7E805621E350287
 - expected_values:
     BRONCO_DES_TQ_CONV_SLIP: 1023
   response: 7E805621E350FFC
