@@ -1,0 +1,8 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    BRONCO_ODO_PSCM: 115276
+  response: 7380662DD0101C24C
+- expected_values:
+    BRONCO_ODO_PSCM: 115300
+  response: 7380662DD0101C264

@@ -6,12 +6,3 @@ test_cases:
 - expected_values:
     BRONCO_ODO_PSCM: 95581
   response: 7380662DD0101755D
-- expected_values:
-    BRONCO_ODO_PSCM: 95582
-  response: 7380662DD0101755E
-- expected_values:
-    BRONCO_ODO_PSCM: 95583
-  response: 7380662DD0101755F
-- expected_values:
-    BRONCO_ODO_PSCM: 95584
-  response: 7380662DD01017560

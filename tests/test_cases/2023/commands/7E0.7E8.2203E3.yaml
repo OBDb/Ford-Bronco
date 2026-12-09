@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BRONCO_PF_DIFF_P_FEEDBACK_V: 2.00285
   response: 7E8056203E30802
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 3.64421
+  response: 7E8056203E30E92
