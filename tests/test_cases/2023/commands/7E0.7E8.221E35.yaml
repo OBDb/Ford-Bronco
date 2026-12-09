@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221E35
+test_cases:
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 0
+  response: 7E805621E350000
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 4
+  response: 7E805621E350010
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 82
+  response: 7E805621E350148
+- expected_values:
+    BRONCO_DES_TQ_CONV_SLIP: 1023
+  response: 7E805621E350FFC

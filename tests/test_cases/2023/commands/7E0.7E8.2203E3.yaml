@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 1.96377
+  response: 7E8056203E307DA
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 1.96866
+  response: 7E8056203E307DF
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 1.97354
+  response: 7E8056203E307E4
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 1.9882
+  response: 7E8056203E307F3
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 2.00285
+  response: 7E8056203E30802
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 2.04193
+  response: 7E8056203E3082A
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 2.07124
+  response: 7E8056203E30848
+- expected_values:
+    BRONCO_PF_DIFF_P_FEEDBACK_V: 2.12986
+  response: 7E8056203E30884

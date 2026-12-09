@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    BRONCO_BAT_V_7E0: 12.42
+  response: 7E80562F4423084
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.466
+  response: 7E80562F442349A
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.659
+  response: 7E80562F442355B
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.769
+  response: 7E80562F44235C9
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.797
+  response: 7E80562F44235E5
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.824
+  response: 7E80562F4423600
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.852
+  response: 7E80562F442361C
+- expected_values:
+    BRONCO_BAT_V_7E0: 13.879
+  response: 7E80562F4423637
