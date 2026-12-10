@@ -7,8 +7,8 @@ test_cases:
     BRONCO_FUEL_T_7E0: 27.90625
   response: 7E80562042906FA
 - expected_values:
-    BRONCO_FUEL_T_7E0: 40.125
-  response: 7E8056204290A08
+    BRONCO_FUEL_T_7E0: 60.01562
+  response: 7E8056204290F01
 - expected_values:
     BRONCO_FUEL_T_7E0: 64.3125
   response: '7E8056204291014'

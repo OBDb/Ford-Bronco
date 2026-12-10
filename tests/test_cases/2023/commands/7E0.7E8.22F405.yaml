@@ -4,5 +4,5 @@ test_cases:
     BRONCO_CYL_HEAD_T_7E0_2: 25
   response: 7E80462F40541
 - expected_values:
-    BRONCO_CYL_HEAD_T_7E0_2: 92
-  response: 7E80462F40584
+    BRONCO_CYL_HEAD_T_7E0_2: 96
+  response: 7E80462F40588

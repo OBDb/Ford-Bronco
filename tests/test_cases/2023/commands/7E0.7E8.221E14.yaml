@@ -7,5 +7,5 @@ test_cases:
     BRONCO_ACT_TQ_CONV_SLIP: 575.5
   response: 7E805621E1408FE
 - expected_values:
-    BRONCO_ACT_TQ_CONV_SLIP: -1.75
-  response: 7E805621E14FFF9
+    BRONCO_ACT_TQ_CONV_SLIP: -48.5
+  response: 7E805621E14FF3E
