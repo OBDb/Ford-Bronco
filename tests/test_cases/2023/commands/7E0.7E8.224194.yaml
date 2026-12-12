@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224194
 test_cases:
 - expected_values:
-    BRONCO_DTE: 140.3
-  response: 7E805624194057B
+    BRONCO_DTE: 130.4
+  response: '7E8056241940518'
 - expected_values:
     BRONCO_DTE: 179.1
   response: 7E80562419406FF
