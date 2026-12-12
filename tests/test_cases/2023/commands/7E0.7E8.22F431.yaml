@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     BRONCO_DIST_DTC_CLR: 22455
   response: 7E80562F43157B7
+- expected_values:
+    BRONCO_DIST_DTC_CLR: 23919
+  response: 7E80562F4315D6F
