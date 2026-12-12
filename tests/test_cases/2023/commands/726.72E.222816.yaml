@@ -1,8 +1,8 @@
 command_id: 726.72E.222816
 test_cases:
 - expected_values:
-    BRONCO_TP_RLO: 30.2
-  response: 72E05622816025C
+    BRONCO_TP_RLO: 29.85
+  response: '72E056228160255'
 - expected_values:
     BRONCO_TP_RLO: 38.3
   response: 72E0562281602FE
