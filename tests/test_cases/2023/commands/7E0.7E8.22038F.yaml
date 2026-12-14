@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    BRONCO_ECT: 27.46875
-  response: 7E80562038F06DE
+    BRONCO_ECT: 25.71875
+  response: 7E80562038F066E
 - expected_values:
     BRONCO_ECT: 51.90625
   response: 7E80562038F0CFA
