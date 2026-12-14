@@ -7,8 +7,8 @@ test_cases:
     BRONCO_ECT: 51.90625
   response: 7E80562038F0CFA
 - expected_values:
-    BRONCO_ECT: 80.10938
-  response: 7E80562038F1407
+    BRONCO_ECT: 72.0625
+  response: 7E80562038F1204
 - expected_values:
     BRONCO_ECT: 95.76562
   response: 7E80562038F17F1
