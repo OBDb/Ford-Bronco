@@ -7,5 +7,5 @@ test_cases:
     BRONCO_RPM: 575.25
   response: 7E80562F40C08FD
 - expected_values:
-    BRONCO_RPM: 2436.25
-  response: 7E80562F40C2611
+    BRONCO_RPM: 2517.75
+  response: 7E80562F40C2757
