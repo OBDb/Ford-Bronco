@@ -4,11 +4,11 @@ test_cases:
     BRONCO_ECT: 25.71875
   response: 7E80562038F066E
 - expected_values:
-    BRONCO_ECT: 51.90625
-  response: 7E80562038F0CFA
+    BRONCO_ECT: 52.03125
+  response: 7E80562038F0D02
 - expected_values:
-    BRONCO_ECT: 72.0625
-  response: 7E80562038F1204
+    BRONCO_ECT: 67.98438
+  response: 7E80562038F10FF
 - expected_values:
     BRONCO_ECT: 95.76562
   response: 7E80562038F17F1
