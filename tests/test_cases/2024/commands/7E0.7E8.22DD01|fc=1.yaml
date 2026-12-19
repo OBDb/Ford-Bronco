@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22DD01|fc=1
 test_cases:
 - expected_values:
-    BRONCO_ODO: 32737
-  response: 7E80662DD01007FE1
+    BRONCO_ODO: 30959
+  response: 7E80662DD010078EF
 - expected_values:
     BRONCO_ODO: 36607
   response: 7E80662DD01008EFF
