@@ -10,5 +10,5 @@ test_cases:
     BRONCO_ODO: 29696
   response: 7E80662DD01007400
 - expected_values:
-    BRONCO_ODO: 30208
-  response: 7E80662DD01007600
+    BRONCO_ODO: 30464
+  response: 7E80662DD01007700

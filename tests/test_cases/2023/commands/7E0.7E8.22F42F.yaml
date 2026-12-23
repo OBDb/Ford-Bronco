@@ -4,5 +4,10 @@ test_cases:
     BRONCO_FLI: 0
   response: 7E80462F42F00
 - expected_values:
+    BRONCO_FLI: 78.03922
+  response: |-
+    7E80462F42FC7
+    7E80462F42FC7
+- expected_values:
     BRONCO_FLI: 100
   response: 7E80462F42FFF

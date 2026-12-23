@@ -4,5 +4,10 @@ test_cases:
     BRONCO_ENG_LOAD_PCT: 0
   response: 7E80462F40400
 - expected_values:
+    BRONCO_ENG_LOAD_PCT: 41.56863
+  response: |-
+    7E80462F4046A
+    7E80462F4046A
+- expected_values:
     BRONCO_ENG_LOAD_PCT: 100
   response: 7E80462F404FF
