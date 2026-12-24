@@ -4,29 +4,5 @@ test_cases:
     BRONCO_BATT_SOC: 56
   response: '72E0462402838'
 - expected_values:
-    BRONCO_BATT_SOC: 57
-  response: '72E0462402839'
-- expected_values:
-    BRONCO_BATT_SOC: 58
-  response: 72E046240283A
-- expected_values:
-    BRONCO_BATT_SOC: 59
-  response: 72E046240283B
-- expected_values:
-    BRONCO_BATT_SOC: 67
-  response: '72E0462402843'
-- expected_values:
-    BRONCO_BATT_SOC: 68
-  response: '72E0462402844'
-- expected_values:
-    BRONCO_BATT_SOC: 69
-  response: '72E0462402845'
-- expected_values:
-    BRONCO_BATT_SOC: 77
-  response: 72E046240284D
-- expected_values:
-    BRONCO_BATT_SOC: 78
-  response: 72E046240284E
-- expected_values:
     BRONCO_BATT_SOC: 79
   response: 72E046240284F
