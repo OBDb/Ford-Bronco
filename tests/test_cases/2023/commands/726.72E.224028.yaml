@@ -4,5 +4,5 @@ test_cases:
     BRONCO_BATT_SOC: 31
   response: 72E046240281F
 - expected_values:
-    BRONCO_BATT_SOC: 69
-  response: '72E0462402845'
+    BRONCO_BATT_SOC: 72
+  response: '72E0462402848'
