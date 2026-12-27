@@ -4,5 +4,5 @@ test_cases:
     BRONCO_TP_RRO: 26.35
   response: 72E05622815020F
 - expected_values:
-    BRONCO_TP_RRO: 36.4
-  response: 72E0562281502D8
+    BRONCO_TP_RRO: 36.8
+  response: 72E0562281502E0
